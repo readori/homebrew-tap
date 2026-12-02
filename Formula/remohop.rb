@@ -6,24 +6,24 @@
 class Remohop < Formula
   desc "Lightweight peer-to-peer remote control over an end-to-end encrypted session"
   homepage "https://github.com/readori/RemoHop"
-  version "1.0.9"
+  version "1.0.10"
   license "AGPL-3.0-only"
 
   # The macOS binary is one universal (arm64 + x86_64), Developer ID signed and
   # notarized executable. Homebrew must not modify it (that would void the signature).
   on_macos do
-    url "https://github.com/readori/RemoHop/releases/download/v1.0.9/remohop_darwin_universal.tar.gz"
-    sha256 "3a6c80978f1e307c76c0f91d571e77346c87c754be42dd8286e245ca737927e5"
+    url "https://github.com/readori/RemoHop/releases/download/v1.0.10/remohop_darwin_universal.tar.gz"
+    sha256 "9d355a9acd372bf67c4039276c8f4d33193b04584b81653f8fb223e627fbec1a"
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/readori/RemoHop/releases/download/v1.0.9/remohop_linux_amd64.tar.gz"
-      sha256 "446528b6042343411c8563d336dc9dfe06d110778b453e0675daa48b413f65b7"
+      url "https://github.com/readori/RemoHop/releases/download/v1.0.10/remohop_linux_amd64.tar.gz"
+      sha256 "d1af475c37dc6dc3fccb13cdcc36a9de42c73db0469a2a3a0ed3d5ade0bd4040"
     end
     on_arm do
-      url "https://github.com/readori/RemoHop/releases/download/v1.0.9/remohop_linux_arm64.tar.gz"
-      sha256 "fdacdc8c862e18de384483786561f35b1ed9c49cddcaa93fccefc717a75562f2"
+      url "https://github.com/readori/RemoHop/releases/download/v1.0.10/remohop_linux_arm64.tar.gz"
+      sha256 "3e85897392825c0416722dfcbe2d2c425e774a9bd5e9e1b1fcdc0957c958f27b"
     end
   end
 
