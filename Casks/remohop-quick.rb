@@ -6,10 +6,10 @@
 # it keeps its old name (from when RemoHop.app was quick support) so that installed
 # copies keep upgrading.
 cask "remohop-quick" do
-  version "1.0.12"
-  sha256 "5f2e2067515a5d0ce2a367e6401c201bbad63add75a806f101980f34ea4df55a"
+  version "1.0.13"
+  sha256 "7082bcc16c75f755047dd4a60f8b76d9eecb40b81129d19eae9e6d5667cdec9c"
 
-  url "https://github.com/readori/RemoHop/releases/download/v1.0.12/RemoHop-macos.dmg",
+  url "https://github.com/readori/RemoHop/releases/download/v1.0.13/RemoHop-macos.dmg",
       verified: "github.com/readori/RemoHop/"
   name "RemoHop"
   desc "Remote desktop: connect to your computers and let others help on this Mac"
